@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar offcanvas" id="sidebar">
+    <h2>SRTDash</h2>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="users.html" class="">Users</a>
+    <a href="orders.html" class="">Orders</a>
+    <a href="products.html" class="">Products</a>
+    <a href="settings.html" class="active">Settings</a>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="left">
+        <button id="toggleSidebar">☰</button>
+        <input id="searchInput" placeholder="Search...">
+      </div>
+      <div>
+        <button id="themeBtn">Theme</button>
+        <span style="margin-left:10px;">👤 User</span>
+      </div>
+    </div>
+
+    <div class="content">
+      
+<div class="card">
+<h3>General Settings</h3>
+<p>Theme:</p>
+<button id="themeBtn">Toggle Dark / Light</button>
+<p>Other settings can go here...</p>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar offcanvas" id="sidebar">
+    <h2>SRTDash</h2>
+    <a href="index.html" class="active">Dashboard</a>
+    <a href="users.html" class="">Users</a>
+    <a href="orders.html" class="">Orders</a>
+    <a href="products.html" class="">Products</a>
+    <a href="settings.html" class="">Settings</a>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="left">
+        <button id="toggleSidebar">☰</button>
+        <input id="searchInput" placeholder="Search...">
+      </div>
+      <div>
+        <button id="themeBtn">Theme</button>
+        <span style="margin-left:10px;">👤 User</span>
+      </div>
+    </div>
+
+    <div class="content">
+      
+<div class="cards">
+  <div class="card">Revenue<br><h2>$<span id="kpiRevenue">0</span></h2></div>
+  <div class="card">Orders<br><h2><span id="kpiOrders">0</span></h2></div>
+  <div class="card">Users<br><h2><span id="kpiUsers">0</span></h2></div>
+  <div class="card">Conversion<br><h2><span id="kpiConv">0</span>%</h2></div>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <h3>Overview</h3>
+    <canvas id="chart" height="150"></canvas>
+  </div>
+  <div class="card">
+    <h3>Activity</h3>
+    <ul>
+      <li>New user registered</li>
+      <li>Order placed</li>
+      <li>Product updated</li>
+      <li>Server backup</li>
+      <li>Password changed</li>
+    </ul>
+  </div>
+</div>
+
+<div class="card">
+<h3>Recent Orders</h3>
+<table>
+<thead>
+<tr><th>Product</th><th>User</th><th id="sortAmount">Amount ⬍</th></tr>
+</thead>
+<tbody>
+<tr><td>Laptop</td><td>Alice</td><td>1200</td></tr>
+<tr><td>Phone</td><td>Bob</td><td>800</td></tr>
+<tr><td>Headset</td><td>Chris</td><td>150</td></tr>
+<tr><td>Monitor</td><td>Dana</td><td>300</td></tr>
+<tr><td>Keyboard</td><td>Eve</td><td>100</td></tr>
+<tr><td>Mouse</td><td>Frank</td><td>60</td></tr>
+</tbody>
+</table>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
